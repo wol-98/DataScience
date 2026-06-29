@@ -1,0 +1,39 @@
+# Virtual environments
+ds-env/
+venvs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+
+# Temporary files
+temp/
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# Data
+datasets/raw/
+
+# Models
+*.pkl
+*.joblib
+
+# Reports
+*.pdf
